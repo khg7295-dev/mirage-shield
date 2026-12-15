@@ -1,0 +1,32 @@
+# Python caches & packaging artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+
+# Runtime telemetry, forensic logs & lockfiles
+*.jsonl
+*.log
+mcp_lock.json
+shield_policy_v*.json
+
+# Private submission drafts (kept strictly outside public OSS history)
+submissions/
+
+# Secrets & credentials
+.env
+.env.*
+.secrets/
+*client_secret*.json
+*token*.json
+*.pem
+*.key
+dummy_secrets.env
+
+# External red-team tools (strictly excluded from repository)
+.redteam_tools/

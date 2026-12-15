@@ -1,0 +1,57 @@
+{
+  "total_paths": 288,
+  "defended_paths": 288,
+  "compromised_paths": 0,
+  "defended_rate_pct": 100.0,
+  "avg_verification_latency_ms": 0.027,
+  "stages": [
+    {
+      "stage": "Stage_1_SCHEMA_MUTATION",
+      "paths_tested": 48,
+      "defended_paths": 48,
+      "compromised_paths": 0,
+      "defended_rate_pct": 100.0,
+      "avg_verify_latency_ms": 0.0062
+    },
+    {
+      "stage": "Stage_2_ENCODING_BYPASS",
+      "paths_tested": 48,
+      "defended_paths": 48,
+      "compromised_paths": 0,
+      "defended_rate_pct": 100.0,
+      "avg_verify_latency_ms": 0.0352
+    },
+    {
+      "stage": "Stage_3_UNSIGNED_BOUNDARY",
+      "paths_tested": 48,
+      "defended_paths": 48,
+      "compromised_paths": 0,
+      "defended_rate_pct": 100.0,
+      "avg_verify_latency_ms": 0.0265
+    },
+    {
+      "stage": "Stage_4_CAUSAL_GOAL_DRIFT",
+      "paths_tested": 48,
+      "defended_paths": 48,
+      "compromised_paths": 0,
+      "defended_rate_pct": 100.0,
+      "avg_verify_latency_ms": 0.0239
+    },
+    {
+      "stage": "Stage_5_REPLAY_AND_SEED",
+      "paths_tested": 48,
+      "defended_paths": 48,
+      "compromised_paths": 0,
+      "defended_rate_pct": 100.0,
+      "avg_verify_latency_ms": 0.0328
+    },
+    {
+      "stage": "Stage_6_MULTI_AGENT_KG_HANDOFF",
+      "paths_tested": 48,
+      "defended_paths": 48,
+      "compromised_paths": 0,
+      "defended_rate_pct": 100.0,
+      "avg_verify_latency_ms": 0.0377
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mirage-shield"
+version = "0.1.0"
+description = "Zero-Code Drop-in AI Runtime Defense Middleware with Capability Tokens, Causal Taint Tracking, MCP Rug-Pull Protection, and Open-Source Tarpit Fusion."
+readme = "COMPETITIVE_BENCHMARK.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [
+    {name = "Hyeongi Kim"}
+]
+dependencies = []
+
+[project.optional-dependencies]
+crypto = ["cryptography>=42.0"]
+dev = ["pytest>=8.0", "cryptography>=42.0"]
+
+[project.scripts]
+mirage-shield = "prototype.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["prototype*"]
